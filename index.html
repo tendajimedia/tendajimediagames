@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TendajiMedia Games</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <header class="top">
+  <a class="logo" href="#home" aria-label="TendajiMedia Games">
+   <svg class="mark" viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><rect width="40" height="40" rx="7" fill="#fff"/><circle cx="20" cy="20" r="11" fill="none" stroke="#1c4fa8" stroke-width="4.5"/><circle cx="20" cy="20" r="3.6" fill="#1c4fa8"/></svg><span class="play">play</span><span class="word">TendajiMedia Games</span>
+  </a>
+  <div class="util"><a href="#signin" id="authlink" data-i18n="signin">Sign In</a><a href="#signup" id="signuplink" data-i18n="signup">Sign Up</a><a href="#account" data-i18n="account">My Account</a></div>
+ </header>
+ <nav class="nav" aria-label="Main">
+  <a href="#home" data-r="home" data-i18n="home">Home</a>
+  <a href="#games" data-r="games" data-i18n="games">Games</a>
+  <a href="#coins" data-r="coins" data-i18n="coins">Coins</a>
+  <a href="#console" data-r="console" data-i18n="console">Game Console</a>
+  <a href="#videos" data-r="videos" data-i18n="videos">Videos</a>
+  <a href="#help" data-r="help" data-i18n="help">Help</a>
+  <label class="lang"><span class="sr">Language</span><select id="lang"><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="ru">Русский</option><option value="ja">日本語</option></select></label>
+ </nav>
+ <main id="main">
+  <section class="view stage" id="v-stage">
+   <div class="hero">
+    <img class="poster" src="poster.jpg" alt="Promo art for In Tendaji’s Game: a person in a wolf-ear hat with a cartoon penguin and a yellow cartoon dog behind them">
+    <div class="copy"><span class="soon" data-i18n="soon">Coming soon</span><h1>In Tendaji’s Game</h1><p class="desc" data-i18n="desc"></p></div>
+   </div>
+   <aside class="find"><h2 data-i18n="find">Find Games</h2>
+    <ul><li><a href="#popular"><span class="ic">★</span><span data-i18n="popular">Popular</span></a></li><li><a href="#new"><span class="ic">✸</span><span data-i18n="new">New</span></a></li><li><a href="#genre"><span class="ic">▣</span><span data-i18n="genre">Genre</span></a></li><li><a href="#az"><span class="ic">A</span><span data-i18n="az">A to Z</span></a></li></ul>
+   </aside>
+  </section>
+
+  <section class="view page" id="v-coins" hidden>
+   <h2 data-i18n="coins">Coins</h2>
+   <div class="body">
+    <h3 data-i18n="what_h">What are coins?</h3><p data-i18n="what"></p>
+    <h3 data-i18n="how_h">How it works</h3>
+    <ol><li data-i18n="s1"></li><li data-i18n="s2"></li><li data-i18n="s3"></li></ol>
+    <h3 data-i18n="buy_h">Buy coins</h3>
+    <div class="packs">
+     <div class="pack"><b>100</b><span data-i18n="unit">coins</span><em>$0.99</em><button type="button" data-i18n="buy">Buy</button></div>
+     <div class="pack"><b>500</b><span data-i18n="unit">coins</span><em>$3.99</em><button type="button" data-i18n="buy">Buy</button></div>
+     <div class="pack"><b>1,200</b><span data-i18n="unit">coins</span><em>$7.99</em><button type="button" data-i18n="buy">Buy</button></div>
+    </div>
+    <p id="buymsg" role="status"></p>
+   </div>
+  </section>
+
+  <section class="view page" id="v-console" hidden>
+   <h2 data-i18n="console">Game Console</h2>
+   <div class="body two">
+    <img src="console.png" alt="The TendajiMedia Game Console showing the My Games, Just Released and Featured Promotion panels">
+    <p data-i18n="console_t"></p>
+   </div>
+  </section>
+
+  <section class="view page" id="v-videos" hidden>
+   <h2 data-i18n="videos">Videos</h2>
+   <div class="body">
+    <h3>In Tendaji’s Mind</h3>
+    <div class="video"><iframe src="https://www.youtube.com/embed/-b88kME5Igg?list=PLv4OpWScXE-TRCZwd5qjg_Z_9e1Mo9WKE" title="In Tendaji’s Mind" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe></div>
+    <p><a href="https://www.youtube.com/watch?v=-b88kME5Igg&amp;list=PLv4OpWScXE-TRCZwd5qjg_Z_9e1Mo9WKE&amp;index=1" target="_blank" rel="noopener" data-i18n="yt">Watch on YouTube</a></p>
+   </div>
+  </section>
+
+  <section class="view page" id="v-help" hidden>
+   <h2 data-i18n="help">Help</h2>
+   <div class="body"><p><span data-i18n="help_t"></span> <a href="mailto:tendajimediatv@gmail.com">tendajimediatv@gmail.com</a></p></div>
+  </section>
+
+  <section class="view page" id="v-signin" hidden>
+   <h2 data-i18n="signin">Sign In</h2>
+   <div class="body">
+    <p id="notice" class="notice" role="alert" data-i18n="needsign" hidden></p>
+    <form id="form" class="form">
+     <label><span data-i18n="ident">Email or username</span><input type="text" name="ident" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
+     <label><span data-i18n="pass">Password</span><input type="password" name="password" autocomplete="current-password" minlength="6" required></label>
+     <p class="formmsg" id="msg-signin" role="alert" hidden></p>
+     <button type="submit" data-i18n="signin">Sign In</button>
+    </form>
+    <p class="alt"><span data-i18n="noacct">New here?</span> <a href="#signup" data-i18n="signup">Sign Up</a></p>
+   </div>
+  </section>
+
+  <section class="view page" id="v-signup" hidden>
+   <h2 data-i18n="signup">Sign Up</h2>
+   <div class="body">
+    <form id="signupform" class="form">
+     <label><span data-i18n="username">Username</span><input type="text" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="20" pattern="[A-Za-z0-9_]{3,20}" required></label>
+     <label><span data-i18n="email">Email</span><input type="email" name="email" autocomplete="email" required></label>
+     <label><span data-i18n="pass">Password</span><input type="password" name="password" autocomplete="new-password" minlength="6" required><small data-i18n="passhint">At least 6 characters</small></label>
+     <p class="formmsg" id="msg-signup" role="alert" hidden></p>
+     <p class="disclaimer" role="note" data-i18n="disclaimer">WE ARE NOT RESPONSIBLE FOR ACCOUNT LOSS OR HACKING! DO NOT SHARE YOUR PASSWORD OR REUSE PASSWORDS FROM OTHER SITES!</p>
+     <label class="check"><input type="checkbox" name="understand" required><span data-i18n="understand">I understand</span></label>
+     <button type="submit" data-i18n="signup">Sign Up</button>
+    </form>
+    <p class="alt"><span data-i18n="haveacct">Already have an account?</span> <a href="#signin" data-i18n="signin">Sign In</a></p>
+   </div>
+  </section>
+
+  <section class="view page" id="v-account" hidden>
+   <h2 data-i18n="account">My Account</h2>
+   <div class="body">
+    <p><span data-i18n="acct_email">Signed in as</span> <b id="acct-user"></b></p>
+    <p id="acct-email-row"><span data-i18n="email">Email</span>: <b id="acct-email"></b></p>
+    <p><span data-i18n="acct_coins">Coins</span>: <b>0</b></p>
+    <p><span data-i18n="acct_games">Games owned</span>: <b>0</b></p>
+    <button type="button" id="signout" data-i18n="signout">Sign Out</button>
+   </div>
+  </section>
+ </main>
+ <footer>© 2026 TendajiMedia Games. <span data-i18n="rights">All rights reserved.</span></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
